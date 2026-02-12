@@ -1,0 +1,9 @@
+(function() {
+    const implementors = Object.fromEntries([["axcpu",[["impl <a class=\"trait\" href=\"https://doc.rust-lang.org/nightly/core/fmt/trait.Debug.html\" title=\"trait core::fmt::Debug\">Debug</a> for <a class=\"struct\" href=\"axcpu/struct.ExtendedState.html\" title=\"struct axcpu::ExtendedState\">ExtendedState</a>",0],["impl <a class=\"trait\" href=\"https://doc.rust-lang.org/nightly/core/fmt/trait.Debug.html\" title=\"trait core::fmt::Debug\">Debug</a> for <a class=\"struct\" href=\"axcpu/struct.FxsaveArea.html\" title=\"struct axcpu::FxsaveArea\">FxsaveArea</a>",0],["impl <a class=\"trait\" href=\"https://doc.rust-lang.org/nightly/core/fmt/trait.Debug.html\" title=\"trait core::fmt::Debug\">Debug</a> for <a class=\"struct\" href=\"axcpu/struct.GdtStruct.html\" title=\"struct axcpu::GdtStruct\">GdtStruct</a>",0],["impl <a class=\"trait\" href=\"https://doc.rust-lang.org/nightly/core/fmt/trait.Debug.html\" title=\"trait core::fmt::Debug\">Debug</a> for <a class=\"struct\" href=\"axcpu/struct.IdtStruct.html\" title=\"struct axcpu::IdtStruct\">IdtStruct</a>",0],["impl <a class=\"trait\" href=\"https://doc.rust-lang.org/nightly/core/fmt/trait.Debug.html\" title=\"trait core::fmt::Debug\">Debug</a> for <a class=\"struct\" href=\"axcpu/struct.TaskContext.html\" title=\"struct axcpu::TaskContext\">TaskContext</a>",0],["impl <a class=\"trait\" href=\"https://doc.rust-lang.org/nightly/core/fmt/trait.Debug.html\" title=\"trait core::fmt::Debug\">Debug</a> for <a class=\"struct\" href=\"axcpu/struct.TrapFrame.html\" title=\"struct axcpu::TrapFrame\">TrapFrame</a>",0]]]]);
+    if (window.register_implementors) {
+        window.register_implementors(implementors);
+    } else {
+        window.pending_implementors = implementors;
+    }
+})()
+//{"start":59,"fragment_lengths":[1538]}
